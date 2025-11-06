@@ -1,0 +1,6 @@
+{
+  "storage_state_path": ".auth/state.json",
+  "downloads_dir": "downloads",
+  "records_dir": "records"
+}
+
